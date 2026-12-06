@@ -7,11 +7,8 @@ tags:
   - 题解
   - 蓝桥杯
 categories:
-  - - pwn
-    - CTF题解
-cover: /images/banner-6.webp
-banner:
-  background: true
+  - - CTF题解
+    - Pwn
 ---
 
 # fd

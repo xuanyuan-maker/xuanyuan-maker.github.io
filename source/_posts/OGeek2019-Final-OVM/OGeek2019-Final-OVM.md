@@ -7,8 +7,8 @@ tags:
   - VM Pwn
   - OGeek2019
 categories:
-  - - pwn
-    - CTF题解
+  - - CTF题解
+    - Pwn
     - VM Pwn
 date: 2026-06-25 15:28:08
 cover:

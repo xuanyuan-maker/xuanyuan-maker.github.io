@@ -7,8 +7,8 @@ tags:
   - VM Pwn
   - CISCN
 categories:
-  - - pwn
-    - CTF题解
+  - - CTF题解
+    - Pwn
     - VM Pwn
 date: 2026-06-16 19:52:56
 cover:
