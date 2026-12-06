@@ -13,6 +13,11 @@ leftbar:
       title: 博客
       url: /
       accent: '#1BCDFC'
+    - id: wp
+      icon: default:documents
+      title: WP
+      url: /categories/CTF题解/
+      accent: '#D49A56'
     - id: project
       icon: example:notebook
       title: 文档
