@@ -7,7 +7,6 @@ tags:
   - pwn
   - 栈溢出
   - ret2libc
-  - 格式化字符串
 categories:
   - - CTF题解
     - Pwn
